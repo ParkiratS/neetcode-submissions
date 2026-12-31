@@ -26,17 +26,17 @@ public:
                 st2.push(c);
         }
 
-        while(!st1.empty()){
-            s1 = st1.top() + s1;
-            st1.pop();
-        }
+        // while(!st1.empty()){
+        //     s1 = st1.top() + s1;
+        //     st1.pop();
+        // }
 
-        while(!st2.empty()){
-            s2 = st2.top() + s2;
-            st2.pop();
-        }
+        // while(!st2.empty()){
+        //     s2 = st2.top() + s2;
+        //     st2.pop();
+        // }
 
-        return s1==s2;
+        return st1==st2;
             
         
     }
